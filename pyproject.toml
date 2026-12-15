@@ -1,0 +1,4 @@
+[project]
+name = "hewow"
+version = "0.1.0"
+description = "Interp vars checks for INI and config files (python, single file, no dependencies)"
